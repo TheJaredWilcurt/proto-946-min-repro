@@ -1,0 +1,19 @@
+{
+  "name": "proto-946-min-repro",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "a": "npm run b",
+    "b": "echo $PATH"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.0.0"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": "11.12.1"
+    }
+  }
+}
